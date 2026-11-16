@@ -1,0 +1,21 @@
+{
+ "schema": "oneq-prereg-anchor/1",
+ "prereg": "docs/PREREG_sch0316_ler_2026-11-16.md",
+ "prereg_sha256": "1b240fd089ce60fcdd0d4fb1428a924f2c2c7407225a76289268968e20cea352",
+ "prereg_blob": "2c6f2da6f76586c118662a0eca0a0ff9c322f4db",
+ "prereg_commit": "cf70eca49538860ffa32c56831b1e35732b00321",
+ "beacon": {
+  "name": "drand mainnet quicknet",
+  "chain_hash": "52db9ba70e0cc0f6eaf7803dd07447a1f5477735fd3f661792ba94600c84e971",
+  "genesis_time": 1692803367,
+  "period_seconds": 3,
+  "public_key": "83cf0f2896adee7eb8b5f01fcad3912212c437e0073e911fb90022d3e760183c8c4b450b6a0a6c3ac6a5776a2d1064510d1fec758c921cc22b0e17e63aaf4bcb5ed66304de9cf809bd274ca73bab4af5a6e9c76a4bc09e76eae8991ef5ece45a",
+  "round": 34022124,
+  "round_time_utc": "2026-11-16T22:55:36Z"
+ },
+ "declared_at_round": 34012524,
+ "lead_hours": 8.0,
+ "margin_hours": 3.0,
+ "seed_domain": "oneq-prereg-seed/1",
+ "rule": "Valid only if this file's OpenTimestamps proof is attested in a Bitcoin block whose timestamp is at least margin_hours before round_time_utc. The run's seeds are then oneq.prereg_seeds.derive_prereg_seeds(randomness of that round, prereg_sha256=..., n=...), and nothing else: data drawn with other seeds is not this preregistration's run."
+}
